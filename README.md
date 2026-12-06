@@ -1,112 +1,85 @@
-<h1 align="center">
-        <samp>&gt; Hey There!, I am
-                <b><a target="_blank" href="https://ehsan-kazemi.ir/">Ehsan Kazemi</a></b>
-        </samp>
-</h1>
+# 👋 Hey There! I'm Ehsan Kazemi
 
-<br/>
+\<p align="center">
+&#x20; \<samp>
+&#x20; \<b>\<a href="[https://ehsan-kazemi.ir](https://ehsan-kazemi.ir)">Ehsan Kazemi\</a>\</b>
+&#x20; \<br />
+&#x20; Self-Taught Software Developer | Full Stack Developer | AI Enthusiast
+&#x20; \</samp>
+\</p>
 
-💻 Self-Taught Software Developer
+\<p align="center">
+&#x20; \<img src="[https://count.getloli.com/@ehsan?theme=rule34&padding=6&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto](https://count.getloli.com/@ehsan?theme=rule34&padding=6&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto)" alt="Profile Views" />
+\</p>
 
-🤖 Interested in Artificial Intelligence & Machine Learning
+---
 
-🌐 Web Developer with experience in React.js, Next.js, and TypeScript
+### 💫 About Me
 
-🚀 Always learning, building, and improving
+- 💻 Self-taught Software Developer with 3+ years of programming experience
+- 🌐 Building modern web applications with React, Next.js, and TypeScript
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- 🧠 Interested in software architecture, problem-solving, and new technologies
+- 🚀 Always learning, building, and improving
+- 🌍 Open to professional opportunities and collaboration
 
-<h2 align="center">🛠 Tech Stack</h2>
+### 🛠️ Tech Stack
 
-### Programming languages
+**Programming Languages**
 
-<!-- <br/> -->
+**Artificial Intelligence & Machine Learning**
 
-![Programming languages](https://skillicons.dev/icons?i=py,js,ts,md)
+**Frontend Development**
 
-<!-- cpp -->
-<!-- <img src="https://skillicons.dev/icons?i=py,js,ts,md" height="45" alt="Programming languages" /> -->
+**Backend Development**
 
-### AI Engineer
+**Databases & Caching**
 
-<!-- <br/> -->
+**Tools & Technologies**
 
-![AI Engineer](https://skillicons.dev/icons?i=pytorch,sklearn)
+---
 
-<!-- <img src="https://skillicons.dev/icons?i=https://skillicons.dev/icons?i=pytorch,sklearn" height="45" alt="AI Engineer skills" /> -->
+### 🎯 Goals & Interests
 
-### Front-end
-
-<!-- <br/> -->
-
-![Front-end](https://skillicons.dev/icons?i=nextjs,react,astro,html,css,bootstrap,tailwind,styledcomponents,emotion,materialui)
-
-<!--<img src="https://skillicons.dev/icons?i=nextjs,react,astro,html,css,bootstrap,tailwind,styledcomponents,emotion,materialui" height="45" alt="Front-end Skills"  /> -->
-
-### Back-end
-
-<!-- <br/> -->
-
-![Back-end](https://skillicons.dev/icons?i=nodejs,express,nextjs)
-
-<!-- <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs" height="45" alt="Back-end skills" /> -->
-
-### Database
-
-<!-- <br/> -->
-
-![Database](https://skillicons.dev/icons?i=mongodb,redis)
-
-<!-- postgres,sqlite -->
-<!-- <img src="https://skillicons.dev/icons?i=mongodb,redis"  alt="Database"  /> -->
-
-### General + Tools
-
-<!-- <br/> -->
-
-![General + Tools](https://skillicons.dev/icons?i=linux,bash,windows,vim,anaconda,regex,git,github,docker,pycharm,vscode,postman,npm,bun,yarn,webpack,vite,nginx,arduino)
-
-<!-- <img src="https://skillicons.dev/icons?i=linux,bash,windows,vim,anaconda,regex,git,github,docker,pycharm,vscode,postman,npm,bun,yarn,webpack,vite,nginx,arduino"  alt="General + Tools" /> -->
-
-<h2 align="center">🎯 Goals</h2>
-
-- Build real-world AI projects
+- Build impactful real-world AI applications
 - Contribute to open-source projects
-- Gain professional experience in AI and software development
-- Work with talented teams and continue growing as a developer
-- Problem Solving & Sontinuous Learing
+- Improve my software engineering skills
+- Gain professional experience and collaborate with talented developers
+- Explore new technologies and solve challenging problems
 
-<h2 align="center">🌍 Languages</h2>
+### 🌍 Languages
 
-- 🇮🇷 Persian (Native)
-- 🇬🇧 English (Good)
+- 🇮🇷 Persian — Native
+- 🇬🇧 English — Intermediate
 
-<h2 align="center">📫 Find me on</h2>
+---
 
-<div align="center">
-        <a href="mailto:eh3ankazemii@gmail.com" target="_blank"><img alt="Mail"
-                        src="https://img.shields.io/badge/-Mail-EA4335?style=flat-square&logo=Gmail&logoColor=white">
-        </a>
-        <a href="https://www.linkedin.com/in/eh3ankazemi/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" target="_blanc"></a>
-        <a href="https://twitter.com/eh3ankazemi"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="X - Twitter" target="_blanc"></a>
-        <a href="https://instagram.com/eh3ankazemi"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram" target="_blanc"></a>
-        <a href="https://www.youtube.com/c/" target="_blank"><img alt="Youtube"
-                        src="https://img.shields.io/badge/-Youtube-FF0000?style=flat-square&logo=Youtube&logoColor=white">
-        </a>
-</div>
+### 📫 Connect With Me
 
-<br/>
-<h2 align="center">🤸‍♀️ Activity</h2>
+\<p align="center"> \<a href="mailto\:eh3ankazemii\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" /> \</a> \<a href="[https://ehsan-kazemi.ir](https://ehsan-kazemi.ir)"> \<img src="[https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)" alt="Website" /> \</a> \<a href="[https://www.linkedin.com/in/eh3ankazemi/](https://www.linkedin.com/in/eh3ankazemi/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" /> \</a> \<a href="[https://twitter.com/eh3ankazemi](https://twitter.com/eh3ankazemi)"> \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)" alt="X" /> \</a> \<a href="[https://instagram.com/eh3ankazemi](https://instagram.com/eh3ankazemi)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" alt="Instagram" /> \</a> \</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=eh3ankazemi&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-<br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eh3ankazemi&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-<br/>
+---
 
-<samp>
-    <p align="center">
-        ════ ⋆★⋆ ════
-        <br/>
-        "Code. Learn. Build. Repeat 🦾"
-    </p>
-</samp>
+### 📊 GitHub Statistics
+
+\<p align="center"> \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=eh3ankazemi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=eh3ankazemi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)" alt="GitHub Stats" /> \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=eh3ankazemi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=eh3ankazemi&layout=compact&theme=tokyonight&hide_border=true)" alt="Top Languages" /> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=eh3ankazemi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=eh3ankazemi&theme=tokyonight&hide_border=true)" height="180" alt="GitHub Streak" /> \</p>
+
+### 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=eh3ankazemi&theme=tokyo-night&hide_border=true&radius=12](https://github-readme-activity-graph.vercel.app/graph?username=eh3ankazemi&theme=tokyo-night&hide_border=true&radius=12)" width="100%" alt="Contribution Activity" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<samp>
+&#x20; ═══ ⋆★⋆ ═══
+&#x20; \<br />
+&#x20; \<b>Code. Learn. Build. Repeat. 🦾\</b>
+&#x20; \<br />
+&#x20; ═══ ⋆★⋆ ═══
+&#x20; \</samp>
+\</p>
