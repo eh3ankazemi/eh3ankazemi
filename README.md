@@ -11,15 +11,6 @@
 
 <br/>
 
-<h2 align="center">👋 About Me</h2>
-
-- 💻 Self-taught software developer
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 🌐 Web developer with experience in React.js, Next.js, and TypeScript
-- 🚀 Always learning, building, and improving
-
-<br/>
-
 <h2 align="center">🛠 Tech Stack</h2>
 
 <h3 align="center">Programming Languages</h3>
@@ -96,7 +87,7 @@
   <br/>
   <sub>👀 Profile views</sub>
   <br/>
-  <img src="https://count.getloli.com/@eh3ankazemi?theme=asoul&padding=6&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto" alt="Profile views counter" />
+  <img src="https://count.getloli.com/@ehsan?theme=rule34&padding=4&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto" alt="Profile views counter" />
 </div>
 
 <br/>
