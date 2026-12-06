@@ -87,7 +87,7 @@
   <br/>
   <sub>👀 Profile views</sub>
   <br/>
-  <img src="https://count.getloli.com/@ehsan?theme=rule34&padding=4&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto" alt="Profile views counter" />
+  <img src="https://count.getloli.com/@ehsan?theme=rule34&padding=5&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto" alt="Profile views counter" />
 </div>
 
 <br/>
